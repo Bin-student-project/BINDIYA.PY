@@ -1,0 +1,56 @@
+a=4
+b=2
+print(a**b)
+a=50
+b=30
+print(not(a>b))
+a=float("4.25")
+print(type(a))
+b="2"
+print(type(b))
+b=int("2")
+print(type(b))
+a,b=-6,8
+c=a//b
+print(c,a//b)
+#indexing
+str="Manish"
+print(str[3])
+#concatenation
+str1="Bindiya"
+str2="Kaul"
+print(str1+str2)
+#length function
+str1="Manish"
+str2="Kaul"
+print(len(str1+" "+str2))
+#slicing
+str="Bindiya"
+print(str[1:4])
+print(str[1:])
+#another way to execute
+print(str[0:len(str)])
+#Negative indexing
+str="machine"
+print(str[-5:-1])
+#string functions
+str="user has multiple accounts with samephone number"
+print(str.endswith("le"))
+print(str.endswith("er"))
+#str.capitalize() It will convert ist character into capital letters but only one time. If we want it multiple times the we need to create new string.
+str="i am working as devops engineer"
+str=str.capitalize()
+print(str)
+#another way and with this way we can execute first letter as capital only one time
+str="i am working as devops engineer"
+print(str.capitalize())
+#Str.replace(old,new)  #replaces all occurrences of old to new
+str="I am working as devops engineer"
+print(str.replace("working","studying"))
+#Str.find(word)  #returns Ist index of Ist occurrer
+str="user has multiple accounts with same phone number"
+print(str.find("e"))
+print(str.find("d")) #if first word doesn't contan character which we are finding it will give output as -1
+#Str.count(“am”)  #counts the occurrence of substring
+str="user has multiple accounts with same phone number"
+print(str.count("a"))

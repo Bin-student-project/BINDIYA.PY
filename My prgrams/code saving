@@ -1,0 +1,37 @@
+#import math
+#number=25
+#square_root=math.sqrt(number)
+#print(f"The square root of {number} is {square_root}")
+#import cmath
+#number=-10
+#square_root=cmath.sqrt(number)
+#print(f"The squareroot of {number} is {square_root}")
+#Income=int(input("Income:"))
+#print("purchase iphone") if Income>=400000 and Income<=50000 else print("no purchase for iphone")
+#sal=float(input("salary:"))
+#Tax=sal*(0.1,0.2)[sal<=60000]
+#print(Tax)
+#Age=int(input("Age:"))
+#vote=("yes", "no")[Age>=18]
+##print(vote)
+#conditional statements
+#marks=67
+#if(marks>=90):
+    #print("Grade A")
+#elif(marks>=80):
+    #print("Grade B")
+#elif(marks>=70):
+    #print("Grade C")
+#elif(marks>=60):
+    #print("Grade D")
+#else:
+    #print("pass")
+marks=90
+if(marks>=90):
+    if(marks<=60):
+        print("Grade A")
+    else:
+        print("No Grade")
+else:
+    print("No Grade")
+    
